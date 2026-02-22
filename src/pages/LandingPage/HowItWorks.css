@@ -1,0 +1,64 @@
+.howitworks-section {
+  text-align: center;
+  padding: 60px 10%;
+  background: #ffffff;
+}
+
+.howitworks-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 40px;
+  color: #222;
+}
+
+.howitworks-container {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* Keep the original card shape & layout */
+.howitworks-card {
+  padding: 30px 25px;
+  border-radius: 50% / 25%;
+  color: #222;
+  max-width: 600px;
+  margin: 0 auto;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+
+  /* ✅ center icon and text inside card */
+  text-align: center;
+}
+
+.howitworks-card:hover {
+  transform: translateY(-8px);
+}
+
+/* Icon centered at top */
+.howitworks-icon {
+  font-size: 40px;
+  margin: 0 auto 15px; /* center + space below icon */
+  display: block;       /* center the icon */
+}
+
+.orange {
+  background: #6175eb;
+  color: #fff;
+}
+
+.yellow {
+  background: #e7ecf0;
+  color: #333;
+}
+
+.howitworks-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.howitworks-card p {
+  font-size: 1rem;
+  line-height: 1.6;
+}

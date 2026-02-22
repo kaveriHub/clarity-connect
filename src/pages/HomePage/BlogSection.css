@@ -1,0 +1,212 @@
+.blog-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  color: #2d3748;
+}
+
+.blog-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.blog-title {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.blog-subtitle {
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Carousel wrapper */
+.carousel-wrapper {
+  position: relative;
+}
+
+/* Carousel flex container */
+.carousel {
+  display: flex;
+  flex-wrap: wrap;       /* ✅ allow wrapping */
+  gap: 20px;
+  justify-content: center;
+  scroll-behavior: smooth;
+}
+
+/* Blog card (responsive width) */
+.blog-card {
+  flex: 1 1 calc(33.333% - 20px); /* ✅ 3 per row on desktop */
+  max-width: 350px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.blog-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.35);
+}
+
+.blog-image {
+  width: 100%;
+  height: 200px;
+  background: linear-gradient(45deg, #667eea, #764ba2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+  color: white;
+}
+
+.blog-content {
+  padding: 20px;
+}
+
+.blog-category {
+  display: inline-block;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.blog-card-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.blog-excerpt {
+  color: #718096;
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+
+.blog-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 10px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.blog-author {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.author-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.author-name {
+  font-weight: 600;
+  color: #4a5568;
+  font-size: 0.9rem;
+}
+
+.blog-date {
+  color: #a0aec0;
+  font-size: 0.9rem;
+}
+
+/* Arrows as circles */
+.arrow {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #2d48be;
+  color: white;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+}
+
+.arrow.left {
+  left: -20px;
+}
+
+.arrow.right {
+  right: -20px;
+}
+
+.arrow:hover:not(:disabled) {
+  background: #6328b6;
+  transform: translateY(-50%) scale(1.1);
+}
+
+.arrow:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+/* =====================
+   RESPONSIVE BREAKPOINTS
+===================== */
+
+/* Tablets: 2 cards per row */
+@media (max-width: 1024px) {
+  .blog-title {
+    font-size: 2.5rem;
+  }
+  .blog-subtitle {
+    font-size: 1rem;
+  }
+  .blog-card {
+    flex: 1 1 calc(50% - 20px);
+    max-width: 100%;
+  }
+}
+
+/* Mobile: 1 card per row */
+@media (max-width: 600px) {
+  .blog-container {
+    padding: 30px 10px;
+  }
+  .blog-title {
+    font-size: 1.8rem;
+  }
+  .blog-subtitle {
+    font-size: 0.9rem;
+  }
+  .blog-card {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+  .blog-image {
+    height: 150px;
+    font-size: 2rem;
+  }
+  .blog-content {
+    padding: 15px;
+  }
+  .arrow {
+    display: none; /* ✅ hide arrows on mobile (swipe instead) */
+  }
+}

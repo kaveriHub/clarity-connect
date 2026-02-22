@@ -1,0 +1,97 @@
+.hero-section {
+  background-color: #dfdeeb;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 60px 8%;
+  flex-wrap: nowrap; /* responsive */
+}
+
+.hero-left {
+flex: 0 0 60%;
+  max-width: 60;
+   
+}
+
+.hero-left h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.hero-left p {
+  font-size: 1.4rem;
+  margin-bottom: 30px;
+  color: #444;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.btn-primary {
+  background: #4f46e5;
+  color: white;
+  padding: 12px 28px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  
+}
+
+.btn-secondary {
+  background: #f3f4f6;
+  color: #111;
+  padding: 12px 24px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.hero-features {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.feature-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #f9fafb;
+  padding: 12px 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.feature-box:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+.feature-icon {
+  font-size: 1.5rem;
+  color: #4f46e5;
+}
+
+.hero-right {
+  flex: 0 0 45%;         /* 40% → 45% केलं, image area वाढवला */
+  max-width: 45%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-image {
+  width: 100% !important;         /* full जागा घ्या */
+  max-width: 450px !important;    /* रुंदी वाढवली */
+  height: 400px !important;       /* उंची fix केली */
+  object-fit: cover !important; /* image cut होणार नाही */
+  border-radius: 20px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+}

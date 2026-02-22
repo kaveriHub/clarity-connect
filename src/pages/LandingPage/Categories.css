@@ -1,0 +1,83 @@
+.services-section {
+  background: #ffffff;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 32px;
+  font-weight: bold;
+  color: #222;
+  margin-bottom: 10px;
+  margin-top: 8px;
+}
+
+.underline {
+  width: 60px;
+  height: 4px;
+  background: #06b6d4;
+  margin: 0 auto 40px;
+  border-radius: 2px;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.service-card {
+  background: #fff;
+  color: #000;
+  padding: 30px 20px;
+  border-radius: 20px;
+  box-shadow: 0 6px 16px rgba(18, 37, 209, 0.2);
+  transform: translateY(40px);
+  opacity: 0;
+  border: 1px solid #ddd;
+  transition: all 0.6s ease, box-shadow 0.4s ease;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+/* When visible */
+.service-card.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Hover Effect */
+.service-card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 12px 30px rgba(6, 119, 212, 0.4);
+}
+
+.icon-wrapper {
+  margin-bottom: 15px;
+}
+
+.icon {
+  width: 70px;
+  height: 70px;
+  color: #7046e3;
+}
+
+/* Titles inside card */
+.service-card h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+/* Description text */
+.service-card p {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.5;
+}

@@ -1,0 +1,153 @@
+.advisors-section {
+  background-color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 60px 8%;
+  gap: 60px;
+  flex-wrap: wrap; /* Allow wrap for smaller screens */
+}
+
+.advisor-text {
+  flex: 1;
+  min-width: 280px; /* Prevent text from shrinking too much */
+}
+
+.advisor-text h2 {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.trust-text {
+  display: block;
+  font-size: 1.5rem;
+  color: #01040e;
+  margin-top: 5px;
+  text-align: center;
+}
+
+.advisor-text p {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+.btn-primary {
+  background: #2248c5;
+  color: white;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: transform 0.3s ease;
+}
+
+.btn-primary:hover {
+  transform: scale(1.05);
+}
+
+/* Right side gallery */
+.advisor-gallery {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-auto-rows: 150px;
+  gap: 20px;
+  justify-items: center;
+  align-items: center;
+}
+
+.advisor-gallery img {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.advisor-gallery img:hover {
+  transform: scale(1.08);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Different shapes */
+.big-rect {
+  grid-column: span 2;
+  grid-row: span 2;
+  border-radius: 20px;
+}
+
+.tall-rect {
+  grid-row: span 2;
+  border-radius: 15px;
+}
+
+.small-rect {
+  border-radius: 15px;
+}
+
+.small-square {
+  border-radius: 20px;
+}
+
+.circle {
+  border-radius: 50%;
+}
+
+/* ==================== RESPONSIVE ==================== */
+
+/* Tablets */
+@media (max-width: 992px) {
+  .advisors-section {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 40px;
+  }
+
+  .advisor-text {
+    text-align: center;
+  }
+
+  .advisor-gallery {
+    grid-template-columns: repeat(2, 1fr);
+    grid-auto-rows: 200px;
+  }
+}
+
+/* Mobiles */
+@media (max-width: 600px) {
+  .advisor-text h2 {
+    font-size: 1.6rem;
+  }
+
+  .trust-text {
+    font-size: 1.2rem;
+  }
+
+  .advisor-text p {
+    font-size: 1rem;
+  }
+
+  .btn-primary {
+    padding: 10px 22px;
+    font-size: 0.9rem;
+  }
+
+  .advisor-gallery {
+    grid-template-columns: 1fr; /* Single column */
+    grid-auto-rows: 220px;
+  }
+
+  .big-rect,
+  .tall-rect,
+  .small-rect,
+  .small-square,
+  .circle {
+    grid-column: span 1 !important;
+    grid-row: span 1 !important;
+    border-radius: 15px;
+  }
+}
